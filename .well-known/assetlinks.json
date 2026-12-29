@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.advancelaminate.stocklite",
+        "sha256_cert_fingerprints": ["9E:69:54:0B:A0:CD:CC:9E:83:97:25:E0:4E:90:9E:E1:08:B3:7A:6D:34:14:CC:D9:36:50:AC:BA:6F:3B:40:5E"]
+      }
+    }]
